@@ -131,11 +131,3 @@ ansible-playbook -i inventory play1.yml
 | NodePort service not reachable | Minikube node IP is not exposed | `minikube service <service-name> --url` |
 | `ansible ... UNREACHABLE` | SSH not set up for the host in `inventory` | Copy your SSH key (`ssh-copy-id`) and check `ansible_host` and `ansible_user` |
 | `npm start` fails | Dependencies not installed | Run `npm install` first |
-
-### Screenshots
-
-> Add real screenshots here. Suggested: `kubectl get pods -o wide`, the browser showing the pod name, and the Ansible run output.
->
-> **Placeholder:** `kubectl get pods` output
->
-> **Placeholder:** browser showing `hello nashaat, i am pod ...`
